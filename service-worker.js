@@ -1,4 +1,4 @@
-const CACHE='core-theory-v11-1-29-pwa-logo-fix';
+const CACHE='core-theory-v11-1-30-force-new-icons';
 const STATIC_ASSETS=['./styles.css','./styles-v11.css','./manifest.json','./offline.html'];
 
 self.addEventListener('install',event=>{
