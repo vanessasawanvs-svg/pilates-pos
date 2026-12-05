@@ -1,14 +1,11 @@
-const CACHE='core-theory-v11-1-32-universal-icons';
+const CACHE='core-theory-v11-1-33-restore-proven-icons';
 const STATIC_ASSETS=[
   './styles-v11.css',
   './manifest.json',
   './offline.html',
-  './favicon.ico',
-  './favicon-32x32.png',
-  './icons/core-theory-192.png',
-  './icons/core-theory-512.png',
-  './icons/core-theory-maskable-192.png',
-  './icons/core-theory-maskable-512.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png'
 ];
 
